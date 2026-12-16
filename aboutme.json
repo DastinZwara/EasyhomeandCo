@@ -1,0 +1,13 @@
+{
+  "swe_years_of_experience": "1-2",
+  "approximate_leveling": "L4",
+  "ai_coding_tool_familiarity": {
+    "claude_code": "Regular use",
+    "cursor": "None",
+    "antigravity": "None",
+    "codex": "Occasional use",
+    "gemini_cli_or_code_assist": "Occasional use",
+    "github_copilot_or_cli": "Tried it",
+    "app_builders": "Tried it"
+  }
+}
